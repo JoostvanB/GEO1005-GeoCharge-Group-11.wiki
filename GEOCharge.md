@@ -1,6 +1,6 @@
 # GEOCharge
 
-GEOCharge is the latest useful navigating-app to be able to locate the harging station closest to your destination. Moreover, this tool can be used by city planners to determine the best position for future charging spots.
+GEOCharge is the latest useful navigating-app to be able to locate the charging station closest to your destination. Moreover, this tool can be used by city planners to determine the best position for future charging spots.
 
 ## Story
 
@@ -18,8 +18,8 @@ The planner receives the information provided by the users and can determine the
 ## Planner perspective
 
 - The app opens and shows a map divided by areas. The map shows the current available spots and the areas where the demand is high (under a radius specified by the user).
--  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyze the distance between charging spots and the demanded areas. 
-- The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to closest charging spot.
+-  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyze the distance between charging spots and the demanded areas (see example picture of application screen below).
+- The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to closest charging spot (see example picture of application screen below).
 
 ## Flowchart of the SDSS
 
@@ -27,7 +27,7 @@ The planner receives the information provided by the users and can determine the
 
 ## Application screen
 
-![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide1.JPG)
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide2.JPG)
 
 
 
