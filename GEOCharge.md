@@ -31,6 +31,6 @@ The planner receives the information provided by the users and can determine the
 
 ## Final remarks
 
--It might be best to focus on the "Planner perspective" instead developing two different apps.
+- It might be best to focus on the "Planner perspective" instead developing two different apps.
 
 
