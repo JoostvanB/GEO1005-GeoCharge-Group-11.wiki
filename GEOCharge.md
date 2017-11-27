@@ -29,6 +29,8 @@ The planner receives the information provided by the users and can determine the
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide2.JPG)
 
+## Final remarks
 
+-It might be best to focus on the "Planner perspective" instead developing two different apps.
 
 
