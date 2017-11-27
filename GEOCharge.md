@@ -23,6 +23,11 @@ The planner receives the information provided by the users and can determine the
 
 ## Flowchart of the SDSS
 
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/FlowDiagram.jpg)
+
+## Application screen
+
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide1.JPG)
 
 
 
