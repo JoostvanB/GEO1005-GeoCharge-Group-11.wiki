@@ -17,7 +17,7 @@ The planner receives the information provided by the users and can determine the
 
 ## Planner perspective
 
-- The app opens and shows a map divided by areas. The map shows the current available spots and the areas where the demand is high (under a radius specified by the user).
+- The app opens and shows a map divided by areas. The map shows the current available spots and the areas where the demand is high and supply is low (under a radius specified by the user).
 -  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyze the distance between charging spots and the demanded areas (see example picture of application screen below).
 - The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to closest charging spot (see example picture of application screen below).
 
@@ -32,5 +32,7 @@ The planner receives the information provided by the users and can determine the
 ## Final remarks
 
 - It might be best to focus on the "Planner perspective" instead developing two different apps.
+- The algorithm should not just look for the highest demand, but also critical locations in a map where the supply of charging spots is low.
+- Not quite figured out how to simulate the data coming from the electric car drivers.
 
 
