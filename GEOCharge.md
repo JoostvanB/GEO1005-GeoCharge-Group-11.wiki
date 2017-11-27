@@ -21,6 +21,9 @@ The planner receives the information provided by the users and can determine the
 -  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyze the distance between charging spots and the demanded areas. 
 - The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to closest charging spot.
 
+## Flowchart of the SDSS
+
+
 
 
 
