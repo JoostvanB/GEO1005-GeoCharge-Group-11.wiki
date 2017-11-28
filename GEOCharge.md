@@ -35,4 +35,5 @@ The planner receives the information provided by the users and can determine the
 - The algorithm should not just look for the highest demand, but also for critical locations in a map where the supply of charging spots is low.
 - Not quite figured out how to simulate the data coming from the electric car drivers.
 
-
+Juan David Godoy Landínez 4626222
+Joost van Berckel 4258037
