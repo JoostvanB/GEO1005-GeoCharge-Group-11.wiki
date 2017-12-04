@@ -17,9 +17,11 @@ The planner uses this app to determine the best location for additional charging
 The app provides the city planner with several views. For example:
 - The map shows the current available spots and the areas where the demand is high and supply is low (under a radius specified by the user). 
 - 
-(
+
+Possible feature of the app:
 -  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyzes the distance between charging spots and the demanded areas (see example picture of application screen below).
-- The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to the closest charging spot (see example picture of application screen below). -> We have to figure out if this is possible with QGIS)
+- The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to the closest charging spot (see example picture of application screen below). 
+-> We have to figure out if this is possible with QGIS
 
 ## Flowchart of the SDSS
 
