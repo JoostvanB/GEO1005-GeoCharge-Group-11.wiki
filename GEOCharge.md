@@ -8,25 +8,31 @@ The planner uses this app to determine the best location for additional charging
 - Location of current charging spots
 - Destination of people with electric cars (or without)
 - Points of interest (E.G. hospitals)
-- Household infromation (e.g. income)
+- Household information (e.g. income)
 - Features of the electrical network
 (- Location of public transportation)
 
 ## Planner perspective
 
-The app provides the city planner with several views. For example:
-- The map shows the current available spots and the areas where the demand is high and supply is low (under a radius specified by the user). 
-- 
+The app provides the city planner with several views (see application screen 1). For example:
+- A map shows the current available spots and the areas where the demand is high and supply is low (under a radius specified by the user). 
+- A map shows information with several points of interest (hospitals, schools) in combination with the demand (destinations).
+- A map shows household income levels in combination with demand.
+- A map shows areas where the electrical network is sufficient (or not) to built additional charging spots in combination with the demand.
 
 Possible feature of the app (we have to figure out if this is possible with QGIS):
--  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyzes the distance between charging spots and the demanded areas (see example picture of application screen below).
-- The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to the closest charging spot (see example picture of application screen below).
+-  The app suggests several areas where aditional charging spots might be needed. This is done by some algorithm such that the app analyzes the distance between charging spots and the demanded areas (see example picture of application screen 2 below).
+- The user should be able to click on one of the suggested areas to get additional information such as the demand and distance to the closest charging spot (see example picture of application screen 2 below).
 
 ## Flowchart of the SDSS
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/FlowDiagram.jpg)
 
-## Application screen
+## Application screen 1
+
+
+
+## Application screen 2 (possible feature)
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide2.JPG)
 
