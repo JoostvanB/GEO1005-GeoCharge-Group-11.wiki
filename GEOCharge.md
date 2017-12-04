@@ -29,7 +29,7 @@ Possible feature of the app (we have to figure out if this is possible with QGIS
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/FlowDiagram.jpg)
 
 ## UML Diagram
-
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/DataModel.JPG)
 ## Application screen 1
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/views.JPG)
