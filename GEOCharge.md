@@ -38,11 +38,12 @@ Possible feature of the app (we have to figure out if this is possible with QGIS
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide2.JPG)
 
-## Final remarks
+## Remarks/questions for next session
 
-- It might be best to focus on the "Planner perspective" instead of developing two different apps.
-- The algorithm should not just look for the highest demand, but also for critical locations in a map where the supply of charging spots is low.
-- Not quite figured out how to simulate the data coming from the electric car drivers.
+- Struggling with QGIS as we do not have a teammember of Geotmatics
+- Include public transportation or not?
+- UML diagram: feedback
+- How to combine data from brightspace and excel (QGIS coordinates and google coordinates)
 
 Juan David Godoy Landínez 4626222
 Joost van Berckel 4258037
