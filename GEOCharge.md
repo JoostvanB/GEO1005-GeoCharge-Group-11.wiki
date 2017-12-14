@@ -42,7 +42,7 @@ Possible feature of the app (we have to figure out if this is possible with QGIS
 
 The user has a definite budget to choose where to place new charging spots. The program provides the user with all the layers of information mentioned in the story section. The user can choose a point in the map as a tentative new charging station. Once he chooses this spot, the program provides the city planner with additional information such as:
 
-![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/TableAnalysis.pdf)
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/AnalysisTable.png)
 
 
 
