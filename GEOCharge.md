@@ -51,6 +51,7 @@ The user has a definite budget to choose where to place new charging spots. The 
 
 - Add electrical network. Discuss UML
 - How to set up the attributes
+- How are electrical networks measured.
 - In the github, you can find the QGIS project containing a clipped version with the following neighbourhoods:
 Noord
 Delfshaven
