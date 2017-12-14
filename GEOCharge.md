@@ -38,12 +38,25 @@ Possible feature of the app (we have to figure out if this is possible with QGIS
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Slide2.JPG)
 
+## Analysis
+
+The user has a definite budget to choose where to place new charging spots. The program provides the user with all the layers of information mentioned in the story section. The user can choose a point in the map as a tentative new charging station. Once he chooses this spot, the program provides the city planner with additional information such as:
+
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/TableAnalysis.pdf)
+
+
+
+
 ## Remarks/questions for next session
 
-- Struggling with QGIS as we do not have a teammember of Geotmatics
-- Include public transportation or not?
-- UML diagram: feedback
-- How to combine data from brightspace and excel (QGIS coordinates and google coordinates)
+- Add electrical network. Discuss UML
+- How to set up the attributes
+- In the github, you can find the QGIS project containing a clipped version with the following neighbourhoods:
+Noord
+Delfshaven
+Centrum
+Kralingen Crooswijk
+- Explain analysis
 
 Juan David Godoy Landínez 4626222
 Joost van Berckel 4258037
