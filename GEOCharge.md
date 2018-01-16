@@ -4,7 +4,7 @@ GEOCharge is the latest city planning tool to assist city-planners to determine 
 
 Developers:\
 Joost van Berckel             4258037\
-Juan David Godoy Landínez     4626222\
+Juan David Godoy Landínez     4626222
 ## Requirements
 
 - Make sure you have installed pandas to use the plugin. Go to your OSGeo4W Shell and type: pip install pandas
