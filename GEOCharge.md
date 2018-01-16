@@ -13,11 +13,21 @@ The planner uses this app to determine the best location for additional charging
 
 With the help of this information, the planner can create scenarios in which new charging spots are created. The application provides the planner with several tools to compare scenarios and make its decision.
 
+The next section gives a step by step guide of the application GeoCharge. 
+
 ## User Guide
 
+Overiview tab 
+
+Once the user opens the plugin, the sample data for the city of Rotterdam is loaded automatically.The button "Load Project" allows the user to load the project of its preference. The overview tab is a tool for the planner to visualize the data layers mentioned before. The visibility of each of the layers can be changed by checking or unchecking the boxes. Since the demand of charging spots and the average household income are both represented with a color map, these two layers cannot be shown simultaneously. 
+
+Scenarios tab
+
+The planner needs to decide where the future charging spots will be located. For this, it can create what is called a scenario . Namely, layers which save coordinates and data with possible future charging spots. The scenarios tab lets the user create and delete these layers. Besides, the tab also offers the option to add and erase specific points from each of the layers. To create a new scenario and add points to its layer, the following instructions must be followed. 
+
 Scenarios intructions:
-- Create a new scenario or select a scenario from the dropdown
-- Press 'Add Points' and select a potential spot, a list will be created below
+- Press 'Create Scenario' and write a name for the scenario in the popup window. 
+- Press 'Add Points' and select a potential spot
 - Press 'Confirm' when all the spots have been chosen
 - Press 'Save scenarios' to make a backup of the scenario's created
 - Compare two charging spots in tab 'Results'
