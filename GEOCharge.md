@@ -2,6 +2,11 @@
 
 GEOCharge is the latest city planning tool to assist city-planners to determine the best position for future charging spots for electric vehicles.
 
+## Requirements
+
+- Make sure you have installed pandas to use the plugin. Go to your OSGeo4W Shell and type: pip install pandas
+- Works on versions 2.18.14 and 2.8.18 of QGIS
+
 ## Concept
 
 The planner uses this app to determine the best location for additional charging spots in the future. The app needs data from a navigation app (for example PlugShare) as an input. The planner can see several layers to identify the critical spots to help him decide. The following layers are included:
@@ -58,10 +63,7 @@ The right side of the graphs (in red) displays the following attributes of the s
 - Demand of the charging spots (5)
 - Distance to closest charging spot (6)
 
-## Requirements
-
-- Make sure you have installed pandas to use the plugin. Go to your OSGEO4WShell and type: pip install pandas
-- Works on versions 2.18.14 and 2.8.18 of QGIS
+The graphs display a butterfly. The wider the wings of the butterfly, the more suitable a potential charging spot is.
 
 ## Selected use case and workflow
 
