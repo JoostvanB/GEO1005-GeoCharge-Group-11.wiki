@@ -63,9 +63,3 @@ Works on 2.8.14 qgis
 ## UML Diagram
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/DataModel.jpg)
 
-## Remarks/questions for next session
-
-See week 6 for all the point required for the final version of the wiki.
-
-Juan David Godoy Landínez 4626222
-Joost van Berckel 4258037
