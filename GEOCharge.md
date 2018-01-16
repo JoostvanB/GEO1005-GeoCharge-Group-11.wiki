@@ -44,7 +44,9 @@ The user has a definite budget to choose where to place new charging spots. The 
 
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/AnalysisTable.png)
 
+## User Guide
 
+Make sure you have installed pandas to use the plugin. Go to your command window and type: pip install pandas
 
 
 ## Remarks/questions for next session
