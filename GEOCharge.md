@@ -33,10 +33,10 @@ Scenarios intructions:
 - Compare two charging spots in tab 'Results'
 
 In the analysis tab, the user is able to compare two potential charging spots. These spots can only be chosen when the user has created a scenario in the previous tab. Furthermore, the results are shown in the tab ‘results’. The following instructions are needed to set up the analysis:
-•	Press 'Choose point' and choose a point from your scenario in the map
-•	Press 'confirm'
-•	Press ‘Choose point’ again and press ‘confirm’
-•	Press button 'Analyze' and go to tab 'results' for a visualisation
+- Press 'Choose point' and choose a point from your scenario in the map
+- Press 'confirm'
+- Press ‘Choose point’ again and press ‘confirm’
+- Press button 'Analyze' and go to tab 'results' for a visualisation
 
 Make sure you have installed pandas to use the plugin. Go to your command window and type: pip install pandas
 
