@@ -48,6 +48,7 @@ The user has a definite budget to choose where to place new charging spots. The 
 
 Make sure you have installed pandas to use the plugin. Go to your command window and type: pip install pandas
 
+Works on 2.8.14 qgis
 
 ## Remarks/questions for next session
 
