@@ -2,6 +2,9 @@
 
 GEOCharge is the latest city planning tool to assist city-planners to determine the best position for future charging spots for electric vehicles.
 
+Developers:
+Joost van Berckel             4258037
+Juan David Godoy Landínez     4626222
 ## Requirements
 
 - Make sure you have installed pandas to use the plugin. Go to your OSGeo4W Shell and type: pip install pandas
@@ -22,15 +25,15 @@ The next section gives a step by step guide of the application GeoCharge.
 
 ## User Guide
 
-Overiview tab 
+Overview tab 
 
-Once the user opens the plugin, the sample data for the city of Rotterdam is loaded automatically.The button "Load Project" allows the user to load the project of its preference. The overview tab is a tool for the planner to visualize the data layers mentioned before. The visibility of each of the layers can be changed by checking or unchecking the boxes. Since the demand of charging spots and the average household income are both represented with a color map, these two layers cannot be shown simultaneously. 
+Once the user opens the plugin, the sample data for the city of Rotterdam is loaded automatically. The button "Load Project" allows the user to load the project of its preference. The overview tab is a tool for the planner to visualize the data layers mentioned before. The visibility of each of the layers can be changed by checking or unchecking the boxes. Since the demand of charging spots and the average household income are both represented with a color map, these two layers cannot be shown simultaneously. 
 
 Scenarios tab
 
-The planner needs to decide where the future charging spots will be located. For this, the user can create what is called a scenario. Namely, layers which save coordinates and data with possible future charging spots. The scenarios tab lets the user create and delete these layers. Besides, the tab also offers the option to add and erase specific points from each of the layers. To create a new scenario and add points to its layer, the following instructions must be followed. 
+The planner needs to decide where the future charging spots will be located. For this, the user can create what is called a scenario; layers which save coordinates and data with possible future charging spots. The scenarios tab lets the user create and delete these layers. Besides, the tab also offers the option to add and erase specific points from each of the layers. To create a new scenario and add points to its layer, the following instructions must be followed. 
 
-- Press 'Create Scenario' and write a name for the scenario in the popup window. 
+- Press 'Create Scenario' and write a name for the scenario in the popup window
 - Press 'Add Points' and select as many potential spots as necessary
 - Press 'Confirm' when all the spots have been chosen
 - Press 'Save scenarios' to make a backup of the scenario's created
@@ -41,7 +44,7 @@ To delete points from a layer:
 - Press 'Confirm' when all the spots have been chosen
 - Press 'Save scenarios' to make a backup of the scenario's created
 
-The Scenarios Tab also creates a table with all the information for each of the points of the layer. It includesits position, demand of charging spots and average household income in the area. This table can be visualized in the the table view panel on the bottom of the tab or as a csv file in the automatically created 'QGIS files' folder under the name of 'attrtable.csv'.
+The Scenarios Tab also creates a table with all the information for each of the points in the layer. It includes its position, demand of charging spots and average household income in the area. This table can be visualized in the the table view panel on the bottom of the tab or as a csv file in the automatically created 'QGIS files' folder under the name of 'attrtable.csv'.
 
 Analysis tab
 
@@ -49,7 +52,7 @@ In the analysis tab, the user is able to compare two potential charging spots. T
 - Press 'Choose point' and choose a point from your scenario in the map
 - Press 'confirm'
 - Press ‘Choose point’ again and press ‘confirm’
-- Press button 'Analyze' and go to tab 'results' for a visualisation
+- Press button 'Analyze' and go to tab 'results' for the visualisation
 
 Results tab
 
