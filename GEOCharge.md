@@ -1,16 +1,17 @@
 # GEOCharge
 
-GEOCharge is the latest city planning tool to determine the best position for future charging spots.
+GEOCharge is the latest city planning tool to assist city-planners to determine the best position for future charging spots for electric vehicles.
 
-## Story
+## Concept
 
-The planner uses this app to determine the best location for additional charging spots in the future. The app needs data from a navigation app (for example PlugShare) as an input. The planner sees a map with the places where people want to go and the amount of available charging spots (see example picture of application screen below). The planner can see several layers to identify the critical spots to help him decide where to put new charging stations. The following layers are included:
+The planner uses this app to determine the best location for additional charging spots in the future. The app needs data from a navigation app (for example PlugShare) as an input. The planner can see several layers to identify the critical spots to help him decide. The following layers are included:
+- General information (roads, public transportation, water etc.)
 - Location of current charging spots
-- Destination of people with electric cars (or without)
+- Demand of charging spots for electric vehicles per area
 - Points of interest (E.G. hospitals)
-- Household information (e.g. income)
-- Features of the electrical network
-(- Location of public transportation)
+- Average income per area
+
+With the help of this information, the planner can create scenarios in which new charging spots are created. The application provides the planner with several tools to compare scenarios and make its decision.
 
 ## Planner perspective
 
