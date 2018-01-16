@@ -46,10 +46,22 @@ In the analysis tab, the user is able to compare two potential charging spots. T
 - Press ‘Choose point’ again and press ‘confirm’
 - Press button 'Analyze' and go to tab 'results' for a visualisation
 
-Make sure you have installed pandas to use the plugin. Go to your command window and type: pip install pandas
+Results tab
 
-Works on 2.8.14 qgis
+The visualisation of the analysis will be shown in the tab ‘Results’. Two graphs with several statistics of the two potential charging spots are saved (in the QGIS files folder) and demonstrated. The left side of the two charts (in blue) shows the following statistics of the spots:
+- Average household income in the area (1)
+- The Distance to the closest Point of Interest (2)
+- Number of Points of Interest within 200m radius (3)
 
+The right side of the graphs (in red) displays the following attributes of the spots:
+- Average occupation of closest charging spot (4)
+- Demand of the charging spots (5)
+- Distance to closest charging spot (6)
+
+## Requirements
+
+- Make sure you have installed pandas to use the plugin. Go to your OSGEO4WShell and type: pip install pandas
+- Works on versions 2.18.14 and 2.8.18 of QGIS
 
 ## Selected use case and workflow
 
