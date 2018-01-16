@@ -15,6 +15,19 @@ With the help of this information, the planner can create scenarios in which new
 
 ## User Guide
 
+Scenarios intructions:
+- Create a new scenario or select a scenario from the dropdown
+- Press 'Add Points' and select a potential spot, a list will be created below
+- Press 'Confirm' when all the spots have been chosen
+- Press 'Save scenarios' to make a backup of the scenario's created
+- Compare two charging spots in tab 'Results'
+
+Analysis instruction:
+- Press 'Choose point' and choose a point from your scenario in the map
+- Press 'confirm'
+- Choose another point and confirm it
+- Press button 'Analyze' and go to tab 'results' for a visualisation
+
 Make sure you have installed pandas to use the plugin. Go to your command window and type: pip install pandas
 
 Works on 2.8.14 qgis
