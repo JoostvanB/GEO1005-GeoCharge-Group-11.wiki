@@ -63,8 +63,8 @@ The right side of the graphs (in red) displays the following attributes of the s
 - Demand of the charging spots (5)
 - Distance to closest charging spot (6)
 
-The graphs display a butterfly. The wider the wings of the butterfly, the more suitable a potential charging spot is.
-
+The graphs display a butterfly. The wider the wings of the butterfly, the more suitable a potential charging spot. An example is shown in the following picture. 
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/AnalysisPlot.png)
 ## Selected use case and workflow
 
 - Rotterdam (wants to be this green city with lots of EV, EG, people are not allowed to get into the city with a environment unfriendly car.
