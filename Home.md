@@ -1,4 +1,4 @@
-https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Logo%20plus%20text.JPG
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Logo%20plus%20text.JPG)
 
 # GEOCharge
 
