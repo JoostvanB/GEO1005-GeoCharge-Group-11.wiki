@@ -11,4 +11,4 @@ Juan David Godoy Landínez     4626222
 QGIS 2.18 Plugin
 
 #### Client
-City planners (or Rotterdam)
+City planners
