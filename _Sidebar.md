@@ -1,0 +1,1 @@
+![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/final%20logo.png)
