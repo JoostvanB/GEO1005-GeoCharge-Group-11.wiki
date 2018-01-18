@@ -1,6 +1,6 @@
 ![](https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Logo%20plus%20text.JPG)
 
-#Description
+# Description
 GEOCharge is the latest city planning tool to assist city-planners to determine the best position for future charging spots for electric vehicles.
 
 #Developers:\
