@@ -1,4 +1,4 @@
-Welcome to the GEO1005-GeoCharge-Group-11 wiki!
+https://github.com/JoostvanB/GEO1005-GeoCharge-Group-11/blob/master/Images/Logo%20plus%20text.JPG
 
 # GEOCharge
 
