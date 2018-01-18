@@ -3,7 +3,7 @@
 #### Description
 GEOCharge is the latest city planning tool to assist city-planners to determine the best position for future charging spots for electric vehicles.
 
-#### Developers:\
+#### Developers:
 Joost van Berckel             4258037\
 Juan David Godoy Landínez     4626222
 
